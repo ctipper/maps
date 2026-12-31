@@ -77,7 +77,7 @@ dependencies {
 The project can be also be installed in the local Maven repository:
 
 ```
-mvn install
+./mvnw install -f maps
 ```
 
 ## Sample
@@ -87,7 +87,7 @@ A [sample](https://github.com/gluonhq/maps/tree/master/samples/) is provided in 
 To run the sample:
 
 ```
-mvn javafx:run -f samples
+./mvnw javafx:run -f samples
 ```
 
 ## Contribution

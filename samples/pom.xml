@@ -10,7 +10,7 @@
     <name>Gluon Sample</name>
 
     <properties>
-        <javafx.version>19</javafx.version>
+        <javafx.version>25.0.5.1</javafx.version>
         <attach.version>4.0.18</attach.version>
         <maven.compiler.release>11</maven.compiler.release>
         <main.class>com.gluonhq.maps.samples.MobileSample</main.class>

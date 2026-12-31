@@ -15,7 +15,7 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v3
         with:
-          java-version: 17
+          java-version: 25
           distribution: 'oracle'
           cache: 'maven'
           server-id: ossrh
@@ -24,14 +24,14 @@ jobs:
 
       - name: Build project
         run: |
-          mvn -B -ntp verify -f maps
+          ./mvnw -B -ntp verify -f maps
 
       - name: Publish Snapshots
         if: github.ref == 'refs/heads/main'
         run: |
-          ver=$(mvn help:evaluate -Dexpression=project.version -q -DforceStdout)
+          ver=$(./mvnw -f maps help:evaluate -Dexpression=project.version -q -DforceStdout)
           if [[ $ver == *"SNAPSHOT"* ]]; then
-              mvn -B -ntp deploy -f maps
+              ./mvnw -B -ntp deploy -f maps
           fi
         shell: bash
         env:

@@ -1,4 +1,4 @@
-jdk: 
-  - openjdk21
+jdk:
+  - openjdk25
 install:
-  - mvn clean install -f ./maps/pom.xml
+  - ./mvnw -B -ntp clean install -f maps/pom.xml

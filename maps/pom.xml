@@ -14,7 +14,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <javafx.version>19</javafx.version>
+        <javafx.version>25.0.5.1</javafx.version>
         <attach.version>4.0.18</attach.version>
         <gpg.plugin.version>1.6</gpg.plugin.version>
         <maven.compiler.release>11</maven.compiler.release>
